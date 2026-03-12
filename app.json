@@ -2,6 +2,14 @@
   "expo": {
     "name": "sanat-uygulamam",
     "slug": "sanat-uygulamam",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "d995501c-d499-43ab-bc86-4effdf2779f2"
+      }
+    },
+    "android": {
+      "package": "com.sudek.sanatuygulamam"
+    }
   }
 }

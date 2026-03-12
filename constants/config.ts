@@ -1,4 +1,5 @@
 // constants/Config.ts
+// constants/config.ts
 export const Config = {
-  SERVER_URL: 'http://10.210.205.196:3000', // Burası senin sunucu adresin
+  SERVER_URL: 'https://muze-backend-1.onrender.com', // Artık canlı sunucuya bağlanıyor
 };
